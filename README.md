@@ -4,8 +4,6 @@
   <img src="./public/business-bill-logo.png" alt="Business Bill logo" width="220" />
 </p>
 
-> **Logo file:** Keep `business-bill-logo.png` in `frontend/public/` as shown in the project structure. If your actual logo has a different filename or location, update the image path above to match it.
-
 **Business Billing · Inventory · Accounting Management**
 
 A business management application for billing, inventory, accounts, transactions, and financial reports.
