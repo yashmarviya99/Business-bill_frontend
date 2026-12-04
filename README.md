@@ -1,31 +1,19 @@
-<div align="center">
+# Business Bill
 
-  <img src="./image.webp" alt="Business Bill" width="100%" />
+<p align="center">
+  <img src="./frontend/public/business-bill-logo.png" alt="Business Bill logo" width="220" />
+</p>
 
-  <h1>Business Bill</h1>
+> **Logo file:** Keep `business-bill-logo.png` in `frontend/public/` as shown in the project structure. If your actual logo has a different filename or location, update the image path above to match it.
 
-  <p><strong>Business Billing · Inventory · Accounting Management</strong></p>
+**Business Billing · Inventory · Accounting Management**
 
-  <p>
-    A business management application for billing, inventory, accounts, transactions and financial reports.
-  </p>
+A business management application for billing, inventory, accounts, transactions, and financial reports.
 
-  <p>
-    <a href="#key-modules">Features</a> ·
-    <a href="#installation-and-local-setup">Installation</a> ·
-    <a href="#deploy-the-frontend-to-vercel">Deployment</a>
-  </p>
+[Features](#key-modules) · [Installation](#installation-and-local-setup) · [Deployment](#deploy-the-frontend-to-vercel)
 
-  <p>
-    <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React 19" />
-    <img src="https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white" alt="Vite 8" />
-    <img src="https://img.shields.io/badge/Node.js-Backend-339933?logo=nodedotjs&logoColor=white" alt="Node.js backend" />
-    <img src="https://img.shields.io/badge/Express.js-API-000000?logo=express&logoColor=white" alt="Express API" />
-    <img src="https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb&logoColor=white" alt="MongoDB Atlas" />
-    <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4" />
-  </p>
+**Technology:** `React 19` · `Vite 8` · `Node.js` · `Express.js` · `MongoDB Atlas` · `Tailwind CSS 4`
 
-</div>
 ---
 
 ## Table of Contents
@@ -600,9 +588,7 @@ Run frontend commands from the `frontend/` directory.
 
 ---
 
-<div align="center">
-  <strong>Business Bill</strong><br />
-  <sub>Business Billing · Inventory · Accounting</sub>
-</div>
-#   B u s i n e s s - b i l l _ f r o n t e n d  
- 
+<p align="center">
+  **Business Bill**  
+  Business Billing · Inventory · Accounting
+</p>
