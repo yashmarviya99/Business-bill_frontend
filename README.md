@@ -1,7 +1,7 @@
 # Business Bill
 
 <p align="center">
-  <img src="./frontend/public/business-bill-logo.png" alt="Business Bill logo" width="220" />
+  <img src="./dist/business-bill-logo.png" alt="Business Bill logo" width="220" />
 </p>
 
 > **Logo file:** Keep `business-bill-logo.png` in `frontend/public/` as shown in the project structure. If your actual logo has a different filename or location, update the image path above to match it.
