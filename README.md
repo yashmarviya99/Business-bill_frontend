@@ -1,19 +1,31 @@
 <div align="center">
-  <img src="./image.webp" alt="Business Bill — Business Billing, Inventory and Accounting Management System" width="100%" />
 
-  <p><strong>Business Billing, Inventory &amp; Accounting Management System</strong></p>
-  <p>A full-stack business management application for handling transactions, inventory, accounts, and financial reporting.</p>
+  <img src="./image.webp" alt="Business Bill" width="100%" />
+
+  <h1>Business Bill</h1>
+
+  <p><strong>Business Billing · Inventory · Accounting Management</strong></p>
+
+  <p>
+    A business management application for billing, inventory, accounts, transactions and financial reports.
+  </p>
+
+  <p>
+    <a href="#key-modules">Features</a> ·
+    <a href="#installation-and-local-setup">Installation</a> ·
+    <a href="#deploy-the-frontend-to-vercel">Deployment</a>
+  </p>
 
   <p>
     <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React 19" />
     <img src="https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white" alt="Vite 8" />
     <img src="https://img.shields.io/badge/Node.js-Backend-339933?logo=nodedotjs&logoColor=white" alt="Node.js backend" />
     <img src="https://img.shields.io/badge/Express.js-API-000000?logo=express&logoColor=white" alt="Express API" />
-    <img src="https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb&logoColor=white" alt="MongoDB" />
-    <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+    <img src="https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb&logoColor=white" alt="MongoDB Atlas" />
+    <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4" />
   </p>
-</div>
 
+</div>
 ---
 
 ## Table of Contents
@@ -36,7 +48,6 @@
 - [Troubleshooting](#troubleshooting)
 - [Security Notes](#security-notes)
 - [Contributing](#contributing)
-- [License](#license)
 
 ---
 
@@ -268,6 +279,27 @@ Check your local versions:
 node --version
 npm --version
 ```
+
+### Quick start
+
+```bash
+cd frontend
+npm install
+```
+
+Create `frontend/.env` and set your backend API URL:
+
+```env
+VITE_API_BASE_URL=http://localhost:5000/api
+```
+
+Then start the development server:
+
+```bash
+npm run dev
+```
+
+> The frontend can start independently, but features that read or save business data require the separate backend API to be running.
 
 ## Installation and Local Setup
 
